@@ -1,4 +1,9 @@
 # rsacrack
+
+https://www.reddit.com/r/mathematics/s/zmf8DNoTGi rumours on reddit rsa is cracked
+
+
+
 Please read all of this I tried to crack rsa for one man year by night to pull pretty women with my reputation.
 These are my attempts to crack RSA.
 RSA the encryption algorithm that secures all the Worlds Banks for since 1975 is based on a mathematical
