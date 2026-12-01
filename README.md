@@ -1,8 +1,8 @@
 # rsacrack
 
 https://www.reddit.com/r/mathematics/s/zmf8DNoTGi rumours on reddit rsa is cracked
-
-
+but they seem to be just hubris like mine thinking rsa is crackable.
+Claude having success on some post quantum encryption methods.
 
 Please read all of this I tried to crack rsa for one man year by night to pull pretty women with my reputation.
 These are my attempts to crack RSA.
